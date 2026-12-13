@@ -15,7 +15,14 @@ Windows, Mac veya Android cihazınız için önizleme sürümünü indirin. Uygu
 
 Masaüstü paketi kitap tasarımı becerisini ve çizim kütüphanesini içerir. Android üzerinden bu araçları kullanmak için bilgisayarınıza veya CyberFi Agent Server’a bağlanın.
 
+## Ajanlar ve araçlar
+
+Masaüstü paketlerinde 307 beceri ve 42 alt ajan rolü bulunur. Ajanlar, görev kapsamında uygun araçları kullanma talimatını otomatik alır. Ek hizmetlerin hesap ve bağlantı bilgilerini her kullanıcı kendisi tanımlar.
+
+Windows ve CyberFi Agent Server, Codex ve Claude Code oturumlarında matematik ve proje haritası araçlarını destekler. Proje haritası sorguları için Graphify indeksi oluşturulmuş olmalıdır. Bu Mac önizlemesinde bu iki aracı kullanmak için CyberFi Agent Server’a bağlanın.
+
 ## Dosya doğrulama
 
 [İndirdiğiniz paketin SHA-256 değerini kontrol edin](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-2026.12.13/SHA256SUMS.txt). GitHub’ın otomatik oluşturduğu “Source code” arşivleri yalnızca bu indirme sayfasının dosyalarını içerir.
+
 
