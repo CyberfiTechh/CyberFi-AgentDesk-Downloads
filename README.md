@@ -4,11 +4,11 @@ Windows, Mac veya Android cihazınız için önizleme sürümünü indirin. Uygu
 
 | Platform | İndir | Kurulum |
 | --- | --- | --- |
-| Windows 64 bit | [0.15.6 · EXE](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.6/CyberFi-AgentDesk-0.15.6-Windows-x64.exe) | Kurucu imzasızdır. Windows yayıncı uyarısı gösterebilir. |
+| Windows 64 bit | [0.15.9 · EXE](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.9/CyberFi-AgentDesk-0.15.9-Windows-x64.exe) | Kurucu imzasızdır. Windows yayıncı uyarısı gösterebilir. |
 | Mac · Apple Silicon (M serisi) | [0.15.6 · DMG](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.6/CyberFi-AgentDesk-0.15.6-macOS-arm64.dmg) | Disk kalıbını açıp uygulamayı Uygulamalar klasörüne sürükleyin. |
-| Android · ARM64 | [AgentDesk Lab 2.5.1 · APK](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.5/CyberFi-AgentDesk-Lab-2.5.1-Android-arm64.apk) | APK dosyasını telefonunuzda açın ve kurulum adımlarını izleyin. |
+| Android · ARM64 | [AgentDesk Lab 2.5.2 · APK](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.9/CyberFi-AgentDesk-Lab-2.5.2-Android-arm64.apk) | Önizleme APK’sı önceki Lab sürümüyle aynı Android Debug sertifikasını kullanır. |
 
-**Mac kullanıcıları için** Apple Silicon paketi Developer ID ile imzalandı. Apple noter incelemesi sürüyor. macOS açılışı engellerse güvenlik ayarlarını değiştirmeden onaylı sürümü bekleyin.
+**Mac kullanıcıları için** Apple Silicon 0.15.6 paketi Developer ID ile imzalandı ve Apple noter başvurusu kabul edildi.
 
 ## 0.15.6 ile gelen GitHub bağlantı ayarları
 
@@ -19,7 +19,7 @@ Windows, Mac veya Android cihazınız için önizleme sürümünü indirin. Uygu
 3. Bu cihazda [GitHub cihaz girişini](https://github.com/login/device) açın. Yalnız kendi başlattığınız oturumun kodunu girin ve izinleri kontrol edin. Kodunuzu kimseyle paylaşmayın.
 4. Hesapları yenileyin ve kullanıcı adınızı doğrulayın. Yeni proje oluştururken depo sahibini, adını ve gizlilik seçeneğini kontrol edin. Depo oluşturmayı onayladığınızda proje dosyaları GitHub’a gönderilir.
 
-Android indirmesi önceki Lab 2.5.1 sürümüdür. Yeni GitHub CLI ayarları masaüstü uygulamalarındadır.
+Android Lab 2.5.2 ile sohbet içindeki MP4 çıktılarını açabilirsiniz. Video en fazla 512 MB olabilir. Oynatma geçici indirme tamamlandığında başlar.
 
 ## Yeni klasör ve proje doğrulama
 
@@ -33,7 +33,7 @@ Masaüstü paketi kitap tasarımı becerisini ve çizim kütüphanesini içerir.
 
 ## Ajanlar ve MCP araçları
 
-Windows ve Mac paketleri 307 beceri ve 42 alt ajan rolü içerir. Ajanlar görev kapsamına ve kullanıcı izinlerine uygun araçları değerlendirir. Android uygulaması aynı araçlara eşleştirilmiş bilgisayar veya CyberFi Agent Server üzerinden erişir. Bu sürümde Android istemcisi değişmedi.
+Windows ve Mac paketleri 307 beceri ve 42 alt ajan rolü içerir. Ajanlar görev kapsamına ve kullanıcı izinlerine uygun araçları değerlendirir. Android uygulaması aynı araçlara eşleştirilmiş bilgisayar veya CyberFi Agent Server üzerinden erişir.
 
 | Araç | Kullanım |
 | --- | --- |
@@ -44,9 +44,13 @@ Windows ve Mac paketleri 307 beceri ve 42 alt ajan rolü içerir. Ajanlar görev
 
 Matematik, eğitim ve proje haritası araçları oturumu çalıştıran bilgisayarda veya CyberFi Agent Server’da çalışır. Mevcut özel matematik ve Graphify bağlantıları önceliklidir.
 
+## Proje hafızası
+
+Masaüstü 0.15.9 sürümünde yerel projenin ayarlarından **Genel → Hafıza eşitleme** bölümüne gidin. Doğru sunucu projesini seçip **Eşleştir ve eşitle** düğmesine basın. Açık uygulama bağlantı varken kayıtlı proje notlarını yaklaşık 30 saniyede bir eşitler. Sonraki silmeler de aktarılır. İki kopya farklı düzenlendiyse ikisi de korunur. Eşleştirmeyi kaldırmak notları silmez.
+
 ## Dosya doğrulama
 
-[Masaüstü paketinin SHA-256 değerini kontrol edin](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.6/SHA256SUMS.txt). GitHub’ın otomatik oluşturduğu “Source code” arşivleri yalnızca bu indirme sayfasının dosyalarını içerir.
+[0.15.9 önizlemesinin SHA-256 değerlerini kontrol edin](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.9/SHA256SUMS.txt). GitHub’ın otomatik oluşturduğu “Source code” arşivleri yalnızca bu indirme sayfasının dosyalarını içerir.
 
 
 
