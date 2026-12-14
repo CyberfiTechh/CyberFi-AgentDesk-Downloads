@@ -5,10 +5,10 @@ Windows, Mac veya Android cihazınız için önizleme sürümünü indirin. Uygu
 | Platform | İndir | Kurulum |
 | --- | --- | --- |
 | Windows 64 bit | [0.15.9 · EXE](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.9/CyberFi-AgentDesk-0.15.9-Windows-x64.exe) | Kurucu imzasızdır. Windows yayıncı uyarısı gösterebilir. |
-| Mac · Apple Silicon (M serisi) | [0.15.6 · DMG](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.6/CyberFi-AgentDesk-0.15.6-macOS-arm64.dmg) | Disk kalıbını açıp uygulamayı Uygulamalar klasörüne sürükleyin. |
+| Mac · Apple Silicon (M serisi) | [0.15.9 · DMG](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.9/CyberFi-AgentDesk-0.15.9-macOS-arm64.dmg) | Disk kalıbını açıp uygulamayı Uygulamalar klasörüne sürükleyin. |
 | Android · ARM64 | [AgentDesk Lab 2.5.2 · APK](https://github.com/CyberfiTechh/CyberFi-AgentDesk-Downloads/releases/download/preview-0.15.9/CyberFi-AgentDesk-Lab-2.5.2-Android-arm64.apk) | Önizleme APK’sı önceki Lab sürümüyle aynı Android Debug sertifikasını kullanır. |
 
-**Mac kullanıcıları için** Apple Silicon 0.15.6 paketi Developer ID ile imzalandı ve Apple noter başvurusu kabul edildi.
+**Mac kullanıcıları için** Apple Silicon paketi Developer ID ile imzalandı ve Apple noter onayı doğrulandı.
 
 ## 0.15.6 ile gelen GitHub bağlantı ayarları
 
